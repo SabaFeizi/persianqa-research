@@ -63,3 +63,9 @@ The evaluation uses Ayoubi and Davoodeh's PersianQA. The repository contains cod
 
 This study measures reading comprehension given a passage. The public dataset is based on Persian Wikipedia, so results have limited coverage of colloquial text and other Persian varieties. The grouped split screens exact canonical passage matches and shared titles. Near-duplicate wording and model pretraining exposure remain possible.
 
+
+## Project history
+
+This repository is the reference for the PersianQA research project. The earlier ParsBERT/XLM-R transfer prototype belongs to the project history. Its 16-question ParsBERT smoke test checked execution; a full transfer comparison was never measured. The mmBERT Colab run is documented once in the technical report as one public research result.
+
+[Recorded Colab execution](https://colab.research.google.com/drive/1pnhEi9puR9UUPzzVgeNekZOc_NUtc2FO)

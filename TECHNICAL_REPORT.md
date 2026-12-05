@@ -47,3 +47,7 @@ Of the 1,340 predictions, 562 matched a reference or correctly abstained. The la
 This is a single-seed validation result. The same split served checkpoint selection, threshold tuning and reporting, so the estimate can be optimistic. A confirmatory evaluation calls for frozen settings, multiple training seeds and the official test split. The notebook implements routes for alternative encoders and a grounded Qwen comparison. Their full benchmark results remain pending. The Wikipedia benchmark measures reading comprehension given a passage. Transfer to conversational Persian and other varieties requires separate evidence.
 
 The public release includes the notebook and documentation. The internship describes the project's origin. Reported scores reflect the public PersianQA development run.
+
+## Consolidation and experiment provenance
+
+The original transfer task specified PQuAD-adapted ParsBERT and XLM-RoBERTa Large checkpoints evaluated before and after fine-tuning on PersianQA. The earlier implementation's 16-question ParsBERT smoke test verified its execution path. It provides no full transfer score and was excluded from the benchmark table. This release uses the tested notebook with article-and-passage grouped splits, offset checks, and windowed abstention. The single reported neural run is the mmBERT-small rsLoRA execution described above.
