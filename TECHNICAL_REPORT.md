@@ -28,7 +28,7 @@ The Colab run used [mmBERT-small](https://huggingface.co/jhu-clsp/mmBERT-small/t
 |---|---:|---:|---:|---:|---:|---:|
 | Always abstain | 30.00 | 30.00 | 30.00 | 0.00 | 100.00 | 0.00% |
 | Lexical sentence | 28.36 | 30.64 | 28.13 | 3.58 | 93.78 | 9.48% |
-| mmBERT-small + rsLoRA | **41.94** | **61.80** | **40.67** | **54.70** | **78.36** | **65.30%** |
+| mmBERT-small + rsLoRA | **41.94** | **61.80** | 40.67 | 54.70 | 78.36 | 65.30% |
 
 | Epoch | Training loss | Calibrated validation F1 |
 |---|---:|---:|
@@ -40,7 +40,7 @@ The model's 95% grouped-bootstrap F1 interval was **59.28–64.27**. It describe
 
 ## Error analysis
 
-Of the 1,340 predictions, 562 matched a reference or correctly abstained. The largest error category was partial token overlap (471), followed by missed answerable questions (150), answers to unanswerable questions (87) and wrong spans with zero token overlap (70). Among questions the reader answered, 71.77% lacked an exact match, including partial overlaps. The gap between F1 and EM makes answer-boundary precision an important area for follow-up. In the demo, the reloaded reader returned «فارس» at character offsets [19, 23) and abstained on a population question whose passage supplied no population.
+Of the 1,340 predictions, 562 matched a reference or correctly abstained. The largest error category was partial token overlap (471), followed by missed answerable questions (150), answers to unanswerable questions (87) and wrong spans with zero token overlap (70). Among questions the reader answered, 71.77% lacked an exact match, including partial overlaps. The gap between F1 and EM makes answer-boundary precision an important area for follow-up. In the demo, the reloaded reader returned “Fars” at character offsets [19, 23) and abstained on a population question whose passage supplied no population.
 
 ## Limits and publication scope
 

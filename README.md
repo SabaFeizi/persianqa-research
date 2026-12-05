@@ -4,8 +4,6 @@ A public research extension of an industrial internship project on Persian quest
 
 [Open the notebook](PersianQA_Research_2026.ipynb)
 
-این پروژه یک سامانهٔ پرسش‌وپاسخ استخراجی فارسی است. مدل از متن داده‌شده پاسخ می‌دهد، موقعیت پاسخ را در متن مشخص می‌کند و می‌تواند در نبود شواهد کافی از پاسخ‌دادن صرف‌نظر کند.
-
 ## Run the notebook
 
 The notebook is self-contained. Open it in Jupyter or upload it to Google Colab. Restart the kernel between modes and run the cells in order.
@@ -66,6 +64,6 @@ This study measures reading comprehension given a passage. The public dataset is
 
 ## Project history
 
-This repository is the reference for the PersianQA research project. The earlier ParsBERT/XLM-R transfer prototype belongs to the project history. Its 16-question ParsBERT smoke test checked execution; a full transfer comparison was never measured. The mmBERT Colab run is documented once in the technical report as one public research result.
+This repository is the reference for the PersianQA research project. The earlier ParsBERT/XLM-R transfer prototype belongs to the project history. The 16-question ParsBERT smoke test verified execution. Full transfer results are unavailable. The mmBERT Colab run is documented once in the technical report as one public research result.
 
 [Recorded Colab execution](https://colab.research.google.com/drive/1pnhEi9puR9UUPzzVgeNekZOc_NUtc2FO)
